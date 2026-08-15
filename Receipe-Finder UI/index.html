@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Receipe Finder</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero" id="home">
+      <img
+        src="Banner.jpg.jpeg"
+        alt="TasteTrail food banner"
+        class="hero-image"
+      />
+      <div class="hero-content">
+        <span class="hero-badge">Fresh • Fast • Flavorful</span>
+        <h1>FlavorNest</h1>
+        <p class="tagline">Your Next Favourite Receipe Starts Here.🧑‍🍳🍳</p>
+        <div class="hero-actions">
+          <a href="#categories" class="primary-btn">Explore Recipes</a>
+          <a href="#favourites" class="secondary-btn">Saved Favourites</a>
+        </div>
+      </div>
+    </header>
+
+    <nav class="navbar">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#popular">Popular</a></li>
+        <li><a href="#favourites">Favourites</a></li>
+        <li><a href="profile.html">My Profile</a></li>
+      </ul>
+    </nav>
+
+    <section class="search-section">
+      <div class="container">
+        <h2>Discover Delicious Recipes</h2>
+        <p>Find your favourite recipes and explore delicious food ideas</p>
+        <form class="search-form">
+          <label for="search">Search for your recipes</label>
+          <div class="search-box">
+            <input
+              type="search"
+              id="recipeSearchInput"
+              placeholder="Search for your recipe or dish"
+              required
+            />
+            <button type="submit">Search</button>
+          </div>
+          <div
+            id="searchResults"
+            class="search-results"
+            aria-live="polite"
+          ></div>
+        </form>
+      </div>
+    </section>
+    <div class="container">
+      <div class="stats-row">
+        <div class="stat-item">
+          <strong>50+</strong>
+          <span>Recipes</span>
+        </div>
+        <div class="stat-item">
+          <strong>5</strong>
+          <span>Categories</span>
+        </div>
+        <div class="stat-item">
+          <strong>100%</strong>
+          <span>Responsive</span>
+        </div>
+        <div class="stat-item">
+          <strong>Live</strong>
+          <span>Favourites</span>
+        </div>
+      </div>
+    </div>
+
+    <section id="categories" class="categories-section">
+      <div class="container">
+        <h2>Explore Categories</h2>
+        <div class="categories-grid">
+          <article
+            class="category-card"
+            id="vegetarian"
+            data-category="Vegetarian"
+          >
+            <img src="popular receipes.jpeg" alt="Vegetarian recipes" />
+            <h3>Vegetarian</h3>
+            <p>Explore your delicious vegetarian receipes</p>
+            <a href="recipes.html?category=Vegetarian" class="btn"
+              >View Receipes</a
+            >
+          </article>
+
+          <article
+            class="category-card"
+            id="non-vegetarian"
+            data-category="Non-Vegetarian"
+          >
+            <img src="popular receipes briyani.jpg.jpeg" alt="Non-vegetarian recipes" />
+            <h3>Non-Vegetarian</h3>
+            <p>Explore delicious non-vegetarian receipes.</p>
+            <a href="recipes.html?category=Non-Vegetarian" class="btn"
+              >View Receipes</a
+            >
+          </article>
+
+          <article class="category-card" id="snacks" data-category="Snacks">
+            <img src="popular recepes samosa.jpeg" alt="Snacks" />
+            <h3>Snacks</h3>
+            <p>Discover tasty snacks and quick bites.</p>
+            <a href="recipes.html?category=Snacks" class="btn">View Receipes</a>
+          </article>
+
+          <article class="category-card" id="desserts" data-category="Desserts">
+            <img src="popular receipes cake.jpeg" alt="Desserts" />
+            <h3>Desserts</h3>
+            <p>Indulge in sweet treats and delightful desserts.</p>
+            <a href="recipes.html?category=Desserts" class="btn"
+              >View Receipes</a
+            >
+          </article>
+
+          <article
+            class="category-card"
+            id="drinks"
+            data-category="Drinks &amp; Beverages"
+          >
+            <img src="juices.jpg" alt="Drinks and Beverages" />
+            <h3>Drinks &amp; Beverages</h3>
+            <p>Refresh with cool drinks, shakes, and energizing blends.</p>
+            <a href="recipes.html?category=Drinks%20%26%20Beverages" class="btn"
+              >View Receipes</a
+            >
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="popular" class="popular-section">
+      <div class="container">
+        <h2>Popular Receipes</h2>
+        <p>Explore some of our popular receipes.</p>
+
+        <div class="popular-slider">
+          <div class="popular-slider-track">
+            <article class="recipe-card">
+              <img src="popular receipes.jpeg" alt="Masala Dosa" />
+              <h3>Masala Dosa</h3>
+              <p>Crispy South Indian dosa served with flavorful masala.</p>
+            </article>
+
+            <article class="recipe-card">
+              <img src="popular receipes briyani.jpg.jpeg" alt="Chicken Biryani" />
+              <h3>Chicken Biryani</h3>
+              <p>Aromatic and flavorful rice dish with tender chicken.</p>
+            </article>
+
+            <article class="recipe-card">
+              <img src="popular recepes samosa.jpeg" alt="Evening Snack" />
+              <h3>Samosa</h3>
+              <p>Rich and delicious Snacks.</p>
+            </article>
+
+            <article class="recipe-card">
+              <img src="popular receipes panneer.jpeg" alt="Paneer Butter Masala" />
+              <h3>Paneer Butter Masala</h3>
+              <p>Yummy Paneer Butter served with flavorful masala.</p>
+            </article>
+
+            <article class="recipe-card">
+              <img src="popular receipes gulab jamun.jpeg" alt="Gulab Jammun" />
+              <h3>Gulab Jammun</h3>
+              <p>Soft and juicy milk dumplings soaked in sweet sugar syrup.</p>
+            </article>
+
+            <article class="recipe-card">
+              <img src="popular receipes cake.jpeg" alt="Honey cake" />
+              <h3>Honey Cake</h3>
+              <p>Moist cake and soft layered with creamy honey sweetness.</p>
+            </article>
+
+            <article class="recipe-card">
+              <img src="drinks.jpg" alt="Mango Smoothie" />
+              <h3>Mango Smoothie</h3>
+              <p>Refreshing mango smoothie with a creamy tropical finish.</p>
+            </article>
+
+            <article class="recipe-card">
+              <img src="popular receipes.jpeg" alt="Masala Dosa" />
+              <h3>Masala Dosa</h3>
+              <p>Crispy South Indian dosa served with flavorful masala.</p>
+            </article>
+
+            <article class="recipe-card">
+              <img src="popular receipes briyani.jpg.jpeg" alt="Chicken Biryani" />
+              <h3>Chicken Biryani</h3>
+              <p>Aromatic and flavorful rice dish with tender chicken.</p>
+            </article>
+
+            <article class="recipe-card">
+              <img src="popular recepes samosa.jpeg" alt="Evening Snack" />
+              <h3>Samosa</h3>
+              <p>Rich and delicious Snacks.</p>
+            </article>
+
+            <article class="recipe-card">
+              <img src="popular receipes panneer.jpeg" alt="Paneer Butter Masala" />
+              <h3>Paneer Butter Masala</h3>
+              <p>Yummy Paneer Butter served with flavorful masala.</p>
+            </article>
+
+            <article class="recipe-card">
+              <img src="popular receipes gulab jamun.jpeg" alt="Gulab Jammun" />
+              <h3>Gulab Jammun</h3>
+              <p>Soft and juicy milk dumplings soaked in sweet sugar syrup.</p>
+            </article>
+
+            <article class="recipe-card">
+              <img src="popular receipes cake.jpeg" alt="Honey cake" />
+              <h3>Honey Cake</h3>
+              <p>Moist cake and soft layered with creamy honey sweetness.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="favourites" class="favourites-section">
+      <div class="container">
+        <h2>Your Favourites</h2>
+        <p>Save the dishes you love and revisit them anytime.</p>
+        <div id="favoriteRecipesSection" class="favorite-recipes-grid"></div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-image">
+            <img src="about.jpg.jpeg" alt="About section" />
+          </div>
+          <div class="about-text">
+            <h2>About Recipe Finder</h2>
+            <p>
+              Recipe Finder helps you discover delicious recipes from around the
+              world.
+            </p>
+            <p>
+              Explore vegetarian, non-vegetarian, snacks and desserts in a
+              simple and easy way.
+            </p>
+            <div class="features">
+              <div class="feature">
+                <h3>Easy to Follow</h3>
+                <p>Simple recipes with easy-to-understand instructions.</p>
+              </div>
+              <div class="feature">
+                <h3>Healthy & Tasty</h3>
+                <p>Discover delicious recipes for every food lover.</p>
+              </div>
+              <div class="feature">
+                <h3>Made with Love</h3>
+                <p>Recipes curated for people who love good food.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feedback-section">
+      <div class="container feedback-container">
+        <div class="feedback-card">
+          <h3>Help Us Improve! 💡</h3>
+          <p>Have suggestions? Found a bug? We'd love to hear from you!</p>
+          <button id="openFeedbackBtn" class="feedback-btn">
+            Send Feedback
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="community-section">
+      <div class="container">
+        <div class="community-header">
+          <h2>Community Reviews</h2>
+          <p>All users can view shared feedback from the community.</p>
+        </div>
+        <div id="communityReviewsBoard" class="community-reviews-board"></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h2>FlavorNest</h2>
+            <p>Discover. Cook. Enjoy.</p>
+            <p>
+              Find delicious recipes from vegetarian, non-vegetarian, snacks and
+              desserts, drinks and beverages. Explore and enjoy cooking with
+              FlavorNest.
+            </p>
+          </div>
+          <div class="footer-section">
+            <h3>Contact</h3>
+            <p>Email: flavornest@gmail.com</p>
+            <p>Made with ❤️ for food lovers.</p>
+          </div>
+          <div class="footer-section">
+            <p>&copy; 2026 FlavorNest. All rights reserved.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div id="feedbackModal" class="feedback-modal" aria-hidden="true">
+      <div class="feedback-backdrop" data-close-feedback="true"></div>
+      <div class="feedback-modal-content">
+        <button
+          class="feedback-modal-close"
+          type="button"
+          aria-label="Close feedback"
+        >
+          ×
+        </button>
+        <div class="feedback-form-wrapper">
+          <h2>Send Us Your Feedback 📝</h2>
+          <p>
+            Help us improve FlavorNest! Share your suggestions, report bugs, or
+            tell us what features you'd love to see.
+          </p>
+          <form id="feedbackForm" class="feedback-form">
+            <div class="feedback-input">
+              <label for="feedbackName">Your Name (optional)</label>
+              <input
+                type="text"
+                id="feedbackName"
+                placeholder="Enter your name"
+                maxlength="50"
+              />
+            </div>
+            <div class="feedback-input">
+              <label for="feedbackPhone">Phone Number</label>
+              <input
+                type="tel"
+                id="feedbackPhone"
+                placeholder="Enter your mobile number"
+                maxlength="15"
+                required
+              />
+            </div>
+            <div class="feedback-input">
+              <label for="feedbackType">Feedback Type</label>
+              <select id="feedbackType" required>
+                <option value="">Select type</option>
+                <option value="suggestion">Suggestion</option>
+                <option value="bug">Bug Report</option>
+                <option value="feature">Feature Request</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="feedback-input">
+              <label for="feedbackPhoto">Add Photo (optional)</label>
+              <input type="file" id="feedbackPhoto" accept="image/*" />
+            </div>
+            <div class="feedback-input">
+              <label for="feedbackMessage">Your Message</label>
+              <textarea
+                id="feedbackMessage"
+                placeholder="Tell us what you think..."
+                maxlength="500"
+                rows="4"
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="submit-feedback-btn">
+              Submit Feedback
+            </button>
+          </form>
+          <div
+            id="feedbackSuccess"
+            class="feedback-success"
+            style="display: none"
+          >
+            ✅ Thank you for your feedback! We appreciate your input!
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="profileModal" class="feedback-modal" aria-hidden="true">
+      <div class="feedback-backdrop" data-close-profile="true"></div>
+      <div class="feedback-modal-content profile-modal-content">
+        <button
+          class="feedback-modal-close"
+          type="button"
+          aria-label="Close profile"
+        >
+          ×
+        </button>
+        <div class="feedback-form-wrapper">
+          <h2>Create Your Profile 👤</h2>
+          <p>
+            Save your details so your recent recipes, visit history, and
+            favourite dishes stay personalized for you.
+          </p>
+          <form id="profileForm" class="feedback-form">
+            <div class="feedback-input">
+              <label for="profileName">Full Name</label>
+              <input type="text" id="profileName" maxlength="60" required />
+            </div>
+            <div class="feedback-input">
+              <label for="profilePhone">Phone Number</label>
+              <input
+                type="tel"
+                id="profilePhone"
+                maxlength="15"
+                placeholder="Enter your mobile number"
+                required
+              />
+            </div>
+            <div class="feedback-input">
+              <label for="profileEmail">Email</label>
+              <input type="email" id="profileEmail" maxlength="80" />
+            </div>
+            <div class="feedback-input">
+              <label for="profileCourse">Course / Department</label>
+              <input type="text" id="profileCourse" maxlength="60" />
+            </div>
+            <button type="submit" class="submit-feedback-btn">
+              Save Profile
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

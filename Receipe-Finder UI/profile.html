@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Profile | FlavorNest</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero profile-hero">
+      <img src="hero banner.jpg.jpeg" alt="Profile banner" class="hero-image" />
+      <div class="hero-content">
+        <span class="hero-badge">Private • Personal • Secure</span>
+        <h1>My Profile</h1>
+        <p class="tagline">
+          Your saved dishes, recipe journey, and personal history.
+        </p>
+        <div class="hero-actions">
+          <a href="index.html" class="primary-btn">Back to Home</a>
+          <button
+            id="openProfileBtn"
+            class="secondary-btn profile-page-btn"
+            type="button"
+          >
+            Create / Update Profile
+          </button>
+          <button
+            id="deleteProfileBtn"
+            class="delete-profile-btn profile-page-btn"
+            type="button"
+          >
+            Delete Profile
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="profile.html">My Profile</a></li>
+        <li><a href="recipes.html?category=Vegetarian">Recipes</a></li>
+      </ul>
+    </nav>
+
+    <main class="container profile-page">
+      <section class="profile-section">
+        <div class="profile-panel">
+          <div class="profile-header">
+            <div>
+              <h2>Student Profile</h2>
+              <p>Only you can see this personal recipe dashboard.</p>
+            </div>
+          </div>
+          <div id="profilePrivateSummary" class="profile-summary">
+            <div class="profile-empty">No profile created yet.</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="profileModal" class="feedback-modal" aria-hidden="true">
+      <div class="feedback-backdrop" data-close-profile="true"></div>
+      <div class="feedback-modal-content profile-modal-content">
+        <button
+          class="feedback-modal-close"
+          type="button"
+          aria-label="Close profile"
+        >
+          ×
+        </button>
+        <div class="feedback-form-wrapper">
+          <h2>Create Your Profile 👤</h2>
+          <p>
+            Save your details so your recent recipes, visit history, and
+            favourite dishes remain personal to you.
+          </p>
+          <form id="profileForm" class="feedback-form">
+            <div class="feedback-input">
+              <label for="profileName">Full Name</label>
+              <input type="text" id="profileName" maxlength="60" required />
+            </div>
+            <div class="feedback-input">
+              <label for="profilePhone">Phone Number (optional)</label>
+              <input
+                type="tel"
+                id="profilePhone"
+                maxlength="15"
+                placeholder="Enter your mobile number"
+              />
+            </div>
+            <div class="feedback-input">
+              <label for="profileEmail">Email</label>
+              <input type="email" id="profileEmail" maxlength="80" />
+            </div>
+            <div class="feedback-input">
+              <label for="profileCourse">Course / Department</label>
+              <input type="text" id="profileCourse" maxlength="60" />
+            </div>
+            <div class="feedback-input">
+              <label for="profilePhoto">Profile Photo (optional)</label>
+              <input type="file" id="profilePhoto" accept="image/*" />
+            </div>
+            <button type="submit" class="submit-feedback-btn">
+              Save Profile
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
